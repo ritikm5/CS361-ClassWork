@@ -12,18 +12,6 @@ CS361-ClassWork
 |   |-- tests.pl
 |-- README.md. 
 ```
-
-## Running tests cases
-**SML:**
-```
-sml < tests.sml
-```
-**Prolog:**
-```
-swipl -q -g run_tests -t halt tests.pl
-```
-*Both test files load their corresponding source file
-
 ## Topics covered
 **Standard ML:**
 - Functions and variable
@@ -40,3 +28,14 @@ swipl -q -g run_tests -t halt tests.pl
 - Recursion, factorial, fibonacci, and GCD
 - List operations
 - Bubble sort
+
+## Running tests cases
+**SML:**
+```
+sml < tests.sml
+```
+**Prolog:**
+```
+swipl -q -g run_tests -t halt tests.pl
+```
+*Both test files load their corresponding source file
